@@ -2,7 +2,7 @@ Kraken-cpp est un projet de portage de la bibliothèque java [Kraken](https://gi
 
 Ordre du portage :
 
-- lib de configuration, de log, d'injection de dépendances
+- lib de configuration, de log
 - navmesh
 - D* lite
 - obstacles
