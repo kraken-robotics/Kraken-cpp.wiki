@@ -1,6 +1,6 @@
 Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/The-Kraken-Pathfinding)
 
-Port order :
+# Port order
 
 - configuration lib [#3](../issues/3)
 - data structures [#1](../issues/1)
@@ -11,3 +11,9 @@ Port order :
 - A*
 - multithreading
 - autoreplanning
+
+# Code style
+
+English is the mandatory langage.
+
+The code must comply with [ROS style guide](http://wiki.ros.org/CppStyleGuide)
