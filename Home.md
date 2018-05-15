@@ -1,13 +1,13 @@
-Kraken-cpp est un projet de portage de la bibliothèque java [Kraken](https://github.com/PFGimenez/The-Kraken-Pathfinding)
+Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/The-Kraken-Pathfinding)
 
-Ordre du portage :
+Port order :
 
-- lib de configuration [#3](../issues/3)
-- structures de données [#1](../issues/1)
+- configuration lib [#3](../issues/3)
+- data structures [#1](../issues/1)
 - obstacles [#2](../issues/2)
 - navmesh
 - D* lite
-- tentacules : Bézier et Clothoïdes
+- tentacles : Bezier and clothoids
 - A*
 - multithreading
 - autoreplanning
