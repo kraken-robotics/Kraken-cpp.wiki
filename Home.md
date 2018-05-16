@@ -7,6 +7,7 @@ Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/T
 - obstacles [#2](../issues/2)
 - navmesh
 - D* lite
+- memory pools
 - tentacles : Bezier and clothoids
 - A*
 - multithreading
