@@ -16,6 +16,6 @@ Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/T
 # Code style
 
 - English is the mandatory langage.
-- The code must comply with [ROS style guide](http://wiki.ros.org/CppStyleGuide)
-- You should use stream only in #if
-- You should not use the C libraries
+- The code must comply with [ROS style guide](http://wiki.ros.org/CppStyleGuide).
+- You should use stream only in `#if DEBUG` preprocessor directives.
+- You should not use the C libraries.
