@@ -8,12 +8,12 @@ Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/T
 - navmesh (package `pfg.kraken.dstarlite.navmesh`)
 - obstacles container (package `pfg.kraken.obstacles.container`)
 - D* lite (package `pfg.kraken.dstarlite`)
-- memory pools
-- tentacles : Bezier and clothoids
+- memory pools (package `pfg.kraken.memory`)
+- tentacles (Bezier and clothoids) (package `pfg.kraken.tentacles` and subpackages, `pfg.kraken.engine`)
 - A*
-- multithreading
-- autoreplanning
-- API utilisateur
+- multithreading (package `pfg.kraken.tentacles.computethread`)
+- autoreplanning (package `pfg.kraken.tentacles.autoreplanning`)
+- API utilisateur (package `pfg.kraken`)
 
 # Code style
 
