@@ -3,10 +3,11 @@ Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/T
 # Port order
 
 - configuration lib [#3](../issues/3)
-- data structures [#1](../issues/1)
-- obstacles [#2](../issues/2)
-- navmesh
-- D* lite
+- data structures [#1](../issues/1) (package `pfg.kraken.struct`)
+- obstacles [#2](../issues/2) (package `pfg.kraken.obstacles`)
+- navmesh (package `pfg.kraken.dstarlite.navmesh`)
+- obstacles container (package `pfg.kraken.obstacles.container`)
+- D* lite (package `pfg.kraken.dstarlite`)
 - memory pools
 - tentacles : Bezier and clothoids
 - A*
