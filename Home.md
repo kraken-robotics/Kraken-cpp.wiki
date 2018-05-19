@@ -12,6 +12,7 @@ Kraken-cpp is a port of the java library [Kraken](https://github.com/PFGimenez/T
 - A*
 - multithreading
 - autoreplanning
+- API utilisateur
 
 # Code style
 
